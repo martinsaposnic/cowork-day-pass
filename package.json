@@ -1,0 +1,36 @@
+{
+  "name": "cowork-day-pass",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "14.2.3",
+    "react": "18.2.0",
+    "react-dom": "18.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "20.10.6",
+    "@types/react": "18.2.67",
+    "@types/react-dom": "18.2.21",
+    "eslint": "8.57.0",
+    "eslint-config-next": "14.2.3",
+    "typescript": "5.4.5"
+  },
+  "description": "One-page Next.js app for a $1/$2 day pass to your coworking space. Left side spotlights the space, right side issues the pass with name + access type.",
+  "main": "next.config.js",
+  "author": "",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/martinsaposnic/cowork-day-pass.git"
+  },
+  "bugs": {
+    "url": "https://github.com/martinsaposnic/cowork-day-pass/issues"
+  },
+  "homepage": "https://github.com/martinsaposnic/cowork-day-pass#readme"
+}
